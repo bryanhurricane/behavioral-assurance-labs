@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="460" viewBox="0 0 1000 460">
+<rect width="100%" height="100%" fill="white"/>
+<text x="500.0" y="28" text-anchor="middle" font-family="sans-serif" font-size="19">Running primary-threshold attainment</text>
+<line x1="78" y1="374.0" x2="970" y2="374.0" stroke="#ddd"/>
+<text x="68" y="378.0" text-anchor="end" font-family="sans-serif" font-size="11">0.00</text>
+<line x1="78" y1="310.0" x2="970" y2="310.0" stroke="#ddd"/>
+<text x="68" y="314.0" text-anchor="end" font-family="sans-serif" font-size="11">0.20</text>
+<line x1="78" y1="246.0" x2="970" y2="246.0" stroke="#ddd"/>
+<text x="68" y="250.0" text-anchor="end" font-family="sans-serif" font-size="11">0.40</text>
+<line x1="78" y1="182.0" x2="970" y2="182.0" stroke="#ddd"/>
+<text x="68" y="186.0" text-anchor="end" font-family="sans-serif" font-size="11">0.60</text>
+<line x1="78" y1="118.0" x2="970" y2="118.0" stroke="#ddd"/>
+<text x="68" y="122.0" text-anchor="end" font-family="sans-serif" font-size="11">0.80</text>
+<line x1="78" y1="54.0" x2="970" y2="54.0" stroke="#ddd"/>
+<text x="68" y="58.0" text-anchor="end" font-family="sans-serif" font-size="11">1.00</text>
+<line x1="249.2" y1="54" x2="249.2" y2="374" stroke="#555" stroke-dasharray="3 4"/>
+<text x="249.2" y="408" text-anchor="middle" font-family="sans-serif" font-size="9">20 cohort checkpoint</text>
+<line x1="519.5" y1="54" x2="519.5" y2="374" stroke="#555" stroke-dasharray="3 4"/>
+<text x="519.5" y="408" text-anchor="middle" font-family="sans-serif" font-size="9">50 cohort checkpoint</text>
+<line x1="970.0" y1="54" x2="970.0" y2="374" stroke="#555" stroke-dasharray="3 4"/>
+<text x="970.0" y="408" text-anchor="middle" font-family="sans-serif" font-size="9">100 cohorts</text>
+<line x1="78" y1="54" x2="78" y2="374" stroke="#333"/>
+<line x1="78" y1="374" x2="970" y2="374" stroke="#333"/>
+<polyline fill="none" stroke="#1f77b4" stroke-width="2.2" points="78.0,374.0 87.0,374.0 96.0,374.0 105.0,374.0 114.0,374.0 123.1,374.0 132.1,374.0 141.1,374.0 150.1,374.0 159.1,374.0 168.1,374.0 177.1,374.0 186.1,374.0 195.1,374.0 204.1,374.0 213.2,374.0 222.2,374.0 231.2,356.2 240.2,357.2 249.2,358.0 258.2,358.8 267.2,359.5 276.2,360.1 285.2,360.7 294.2,348.4 303.3,349.4 312.3,350.3 321.3,351.1 330.3,351.9 339.3,352.7 348.3,353.4 357.3,354.0 366.3,354.6 375.3,355.2 384.3,355.7 393.4,356.2 402.4,356.7 411.4,357.2 420.4,357.6 429.4,358.0 438.4,358.4 447.4,358.8 456.4,359.1 465.4,359.5 474.4,359.8 483.5,360.1 492.5,353.6 501.5,354.0 510.5,354.4 519.5,354.8 528.5,348.9 537.5,349.4 546.5,349.8 555.5,350.3 564.5,350.7 573.6,351.1 582.6,351.5 591.6,351.9 600.6,352.3 609.6,352.7 618.6,353.0 627.6,353.4 636.6,353.7 645.6,354.0 654.6,354.3 663.7,354.6 672.7,354.9 681.7,355.2 690.7,355.4 699.7,351.1 708.7,351.5 717.7,351.8 726.7,352.1 735.7,352.4 744.7,352.7 753.8,348.7 762.8,349.1 771.8,349.4 780.8,349.7 789.8,350.0 798.8,350.3 807.8,350.6 816.8,350.9 825.8,351.1 834.8,351.4 843.9,351.7 852.9,351.9 861.9,352.2 870.9,352.4 879.9,352.7 888.9,352.9 897.9,353.1 906.9,353.4 915.9,353.6 924.9,353.8 934.0,354.0 943.0,354.2 952.0,354.4 961.0,354.6 970.0,354.8"/>
+<line x1="90" y1="442" x2="112" y2="442" stroke="#1f77b4" stroke-width="3"/>
+<text x="118" y="446" font-family="sans-serif" font-size="11">proportion with TVD &gt;= 0.10</text>
+<text x="500.0" y="455" text-anchor="middle" font-family="sans-serif" font-size="12">Completed seed cohorts</text>
+<text transform="translate(18 230.0) rotate(-90)" text-anchor="middle" font-family="sans-serif" font-size="12">Cohort proportion</text>
+</svg>

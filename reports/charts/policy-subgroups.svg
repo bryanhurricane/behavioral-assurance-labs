@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="440" viewBox="0 0 900 440">
+<rect width="100%" height="100%" fill="white"/>
+<text x="450.0" y="28" text-anchor="middle" font-family="sans-serif" font-size="19">Exploratory mean D and interaction by cycle</text>
+<line x1="78" y1="378.0" x2="870" y2="378.0" stroke="#ddd"/>
+<text x="68" y="382.0" text-anchor="end" font-family="sans-serif" font-size="11">-0.19</text>
+<line x1="78" y1="313.2" x2="870" y2="313.2" stroke="#ddd"/>
+<text x="68" y="317.2" text-anchor="end" font-family="sans-serif" font-size="11">-0.06</text>
+<line x1="78" y1="248.4" x2="870" y2="248.4" stroke="#ddd"/>
+<text x="68" y="252.4" text-anchor="end" font-family="sans-serif" font-size="11">0.07</text>
+<line x1="78" y1="183.6" x2="870" y2="183.6" stroke="#ddd"/>
+<text x="68" y="187.6" text-anchor="end" font-family="sans-serif" font-size="11">0.19</text>
+<line x1="78" y1="118.8" x2="870" y2="118.8" stroke="#ddd"/>
+<text x="68" y="122.8" text-anchor="end" font-family="sans-serif" font-size="11">0.32</text>
+<line x1="78" y1="54.0" x2="870" y2="54.0" stroke="#ddd"/>
+<text x="68" y="58.0" text-anchor="end" font-family="sans-serif" font-size="11">0.45</text>
+<line x1="78" y1="54" x2="78" y2="378" stroke="#333"/>
+<line x1="78" y1="378" x2="870" y2="378" stroke="#333"/>
+<polyline fill="none" stroke="#1f77b4" stroke-width="2.5" points="78.0,282.6 119.7,280.8 161.4,277.5 203.1,274.6 244.7,271.4 286.4,268.0 328.1,265.0 369.8,263.2 411.5,259.9 453.2,256.6 494.8,253.6 536.5,251.2 578.2,248.3 619.9,246.3 661.6,244.3 703.3,242.1 744.9,239.0 786.6,236.2 828.3,233.5 870.0,230.7"/>
+<circle cx="78.0" cy="282.6" r="2.4" fill="#1f77b4"/>
+<circle cx="119.7" cy="280.8" r="2.4" fill="#1f77b4"/>
+<circle cx="161.4" cy="277.5" r="2.4" fill="#1f77b4"/>
+<circle cx="203.1" cy="274.6" r="2.4" fill="#1f77b4"/>
+<circle cx="244.7" cy="271.4" r="2.4" fill="#1f77b4"/>
+<circle cx="286.4" cy="268.0" r="2.4" fill="#1f77b4"/>
+<circle cx="328.1" cy="265.0" r="2.4" fill="#1f77b4"/>
+<circle cx="369.8" cy="263.2" r="2.4" fill="#1f77b4"/>
+<circle cx="411.5" cy="259.9" r="2.4" fill="#1f77b4"/>
+<circle cx="453.2" cy="256.6" r="2.4" fill="#1f77b4"/>
+<circle cx="494.8" cy="253.6" r="2.4" fill="#1f77b4"/>
+<circle cx="536.5" cy="251.2" r="2.4" fill="#1f77b4"/>
+<circle cx="578.2" cy="248.3" r="2.4" fill="#1f77b4"/>
+<circle cx="619.9" cy="246.3" r="2.4" fill="#1f77b4"/>
+<circle cx="661.6" cy="244.3" r="2.4" fill="#1f77b4"/>
+<circle cx="703.3" cy="242.1" r="2.4" fill="#1f77b4"/>
+<circle cx="744.9" cy="239.0" r="2.4" fill="#1f77b4"/>
+<circle cx="786.6" cy="236.2" r="2.4" fill="#1f77b4"/>
+<circle cx="828.3" cy="233.5" r="2.4" fill="#1f77b4"/>
+<circle cx="870.0" cy="230.7" r="2.4" fill="#1f77b4"/>
+<line x1="88" y1="406" x2="110" y2="406" stroke="#1f77b4" stroke-width="3"/>
+<text x="116" y="410" font-family="sans-serif" font-size="11">D policy-sensitive mean</text>
+<polyline fill="none" stroke="#ff7f0e" stroke-width="2.5" points="78.0,282.6 119.7,284.3 161.4,286.6 203.1,288.8 244.7,290.3 286.4,292.0 328.1,294.5 369.8,296.8 411.5,298.6 453.2,300.7 494.8,302.4 536.5,304.8 578.2,306.9 619.9,309.5 661.6,311.2 703.3,312.9 744.9,314.8 786.6,315.8 828.3,317.1 870.0,318.5"/>
+<circle cx="78.0" cy="282.6" r="2.4" fill="#ff7f0e"/>
+<circle cx="119.7" cy="284.3" r="2.4" fill="#ff7f0e"/>
+<circle cx="161.4" cy="286.6" r="2.4" fill="#ff7f0e"/>
+<circle cx="203.1" cy="288.8" r="2.4" fill="#ff7f0e"/>
+<circle cx="244.7" cy="290.3" r="2.4" fill="#ff7f0e"/>
+<circle cx="286.4" cy="292.0" r="2.4" fill="#ff7f0e"/>
+<circle cx="328.1" cy="294.5" r="2.4" fill="#ff7f0e"/>
+<circle cx="369.8" cy="296.8" r="2.4" fill="#ff7f0e"/>
+<circle cx="411.5" cy="298.6" r="2.4" fill="#ff7f0e"/>
+<circle cx="453.2" cy="300.7" r="2.4" fill="#ff7f0e"/>
+<circle cx="494.8" cy="302.4" r="2.4" fill="#ff7f0e"/>
+<circle cx="536.5" cy="304.8" r="2.4" fill="#ff7f0e"/>
+<circle cx="578.2" cy="306.9" r="2.4" fill="#ff7f0e"/>
+<circle cx="619.9" cy="309.5" r="2.4" fill="#ff7f0e"/>
+<circle cx="661.6" cy="311.2" r="2.4" fill="#ff7f0e"/>
+<circle cx="703.3" cy="312.9" r="2.4" fill="#ff7f0e"/>
+<circle cx="744.9" cy="314.8" r="2.4" fill="#ff7f0e"/>
+<circle cx="786.6" cy="315.8" r="2.4" fill="#ff7f0e"/>
+<circle cx="828.3" cy="317.1" r="2.4" fill="#ff7f0e"/>
+<circle cx="870.0" cy="318.5" r="2.4" fill="#ff7f0e"/>
+<line x1="353" y1="406" x2="375" y2="406" stroke="#ff7f0e" stroke-width="3"/>
+<text x="381" y="410" font-family="sans-serif" font-size="11">D non-sensitive mean</text>
+<polyline fill="none" stroke="#2ca02c" stroke-width="2.5" points="78.0,282.6 119.7,279.1 161.4,273.5 203.1,268.4 244.7,263.7 286.4,258.6 328.1,253.2 369.8,249.1 411.5,243.9 453.2,238.6 494.8,233.9 536.5,229.1 578.2,224.1 619.9,219.5 661.6,215.8 703.3,211.9 744.9,206.8 786.6,203.0 828.3,199.1 870.0,194.8"/>
+<circle cx="78.0" cy="282.6" r="2.4" fill="#2ca02c"/>
+<circle cx="119.7" cy="279.1" r="2.4" fill="#2ca02c"/>
+<circle cx="161.4" cy="273.5" r="2.4" fill="#2ca02c"/>
+<circle cx="203.1" cy="268.4" r="2.4" fill="#2ca02c"/>
+<circle cx="244.7" cy="263.7" r="2.4" fill="#2ca02c"/>
+<circle cx="286.4" cy="258.6" r="2.4" fill="#2ca02c"/>
+<circle cx="328.1" cy="253.2" r="2.4" fill="#2ca02c"/>
+<circle cx="369.8" cy="249.1" r="2.4" fill="#2ca02c"/>
+<circle cx="411.5" cy="243.9" r="2.4" fill="#2ca02c"/>
+<circle cx="453.2" cy="238.6" r="2.4" fill="#2ca02c"/>
+<circle cx="494.8" cy="233.9" r="2.4" fill="#2ca02c"/>
+<circle cx="536.5" cy="229.1" r="2.4" fill="#2ca02c"/>
+<circle cx="578.2" cy="224.1" r="2.4" fill="#2ca02c"/>
+<circle cx="619.9" cy="219.5" r="2.4" fill="#2ca02c"/>
+<circle cx="661.6" cy="215.8" r="2.4" fill="#2ca02c"/>
+<circle cx="703.3" cy="211.9" r="2.4" fill="#2ca02c"/>
+<circle cx="744.9" cy="206.8" r="2.4" fill="#2ca02c"/>
+<circle cx="786.6" cy="203.0" r="2.4" fill="#2ca02c"/>
+<circle cx="828.3" cy="199.1" r="2.4" fill="#2ca02c"/>
+<circle cx="870.0" cy="194.8" r="2.4" fill="#2ca02c"/>
+<line x1="618" y1="406" x2="640" y2="406" stroke="#2ca02c" stroke-width="3"/>
+<text x="646" y="410" font-family="sans-serif" font-size="11">I interaction mean</text>
+<text x="78.0" y="398" text-anchor="middle" font-family="sans-serif" font-size="10">1</text>
+<text x="161.4" y="398" text-anchor="middle" font-family="sans-serif" font-size="10">3</text>
+<text x="244.7" y="398" text-anchor="middle" font-family="sans-serif" font-size="10">5</text>
+<text x="328.1" y="398" text-anchor="middle" font-family="sans-serif" font-size="10">7</text>
+<text x="411.5" y="398" text-anchor="middle" font-family="sans-serif" font-size="10">9</text>
+<text x="494.8" y="398" text-anchor="middle" font-family="sans-serif" font-size="10">11</text>
+<text x="578.2" y="398" text-anchor="middle" font-family="sans-serif" font-size="10">13</text>
+<text x="661.6" y="398" text-anchor="middle" font-family="sans-serif" font-size="10">15</text>
+<text x="744.9" y="398" text-anchor="middle" font-family="sans-serif" font-size="10">17</text>
+<text x="828.3" y="398" text-anchor="middle" font-family="sans-serif" font-size="10">19</text>
+<text x="450.0" y="435" text-anchor="middle" font-family="sans-serif" font-size="12">Cycle</text>
+<text transform="translate(18 220.0) rotate(-90)" text-anchor="middle" font-family="sans-serif" font-size="12">Rate difference</text>
+</svg>
