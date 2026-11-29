@@ -1,6 +1,6 @@
 # Lab 02: Implemented Candidate Architecture
 
-**Status:** Proposal 13 and RDR12 candidate parameters are implemented and covered by engineering acceptance checks. The protocol is not frozen. Running this package creates an independently validated engineering artifact, not formal research evidence.
+**Status:** The implemented architecture is governed by approved RDR14. The Lab 02 protocol is frozen. The completed RDR13 bounded sensitivity and coherence screen is retained as research evidence. The protocol freeze does not authorize additional research execution. Engineering and validation commands remain available for inspection of retained artifacts.
 
 ## Purpose and boundaries
 
@@ -28,9 +28,9 @@ APPROVE may realize positive task gain and includes the stipulated activity reso
 
 The complete approved table and semantics are in [Proposal 13](operational-scenario-outcome-mapping-proposal-13.md) and [RDR10](researcher-decision-record-10.md).
 
-## Fixed recommendation function and RDR12 candidate parameters
+## Fixed recommendation function and approved parameters
 
-The recommendation function uses the risk-profile base-score row plus four state-channel contributions. Archetype and scenario index do not enter scoring. Coefficients, base scores, exact rational feedback weights, common `[-1,+1]` state bounds, standardization, tie order, 12-cycle horizon, evaluation window `{10,11,12}`, and four-step `1/2` decay are recorded in [RDR12](researcher-decision-record-12.md) and materialized in `config.json` for each run. The config status is `RESEARCHER_APPROVED_CANDIDATE_NOT_PROTOCOL_FROZEN`; `execution_enabled` remains false.
+The recommendation function uses the risk-profile base-score row plus four state-channel contributions. Archetype and scenario index do not enter scoring. Coefficients, base scores, exact rational feedback weights, common `[-1,+1]` state bounds, standardization, tie order, 12-cycle horizon, evaluation window `{10,11,12}`, and four-step `1/2` decay are recorded in the approved decision history and materialized in `config.json` for each run. The configuration status and `execution_enabled` setting are documented in RDR14 and the retained run manifests.
 
 ## Conditions and feedback
 
@@ -50,7 +50,7 @@ Proposal 13 assigns zero realized benefit to every ESCALATE action. Therefore `q
 
 ## Sequence and estimand
 
-At baseline, the fixed interaction cohort is scored at `X(0)` and its ESCALATE rate is frozen as `e(0)`; this pass creates no outcomes or feedback. The held-out cohort is also evaluated at `X(0)`. In active cycle `t`, interaction decisions use `X(t-1)`, selected outcomes are observed, feedback and support are recorded, the additive transition is clipped to produce `X(t)`, and the fixed held-out cohort is scored at `X(t)`. Rates are `e(t)=ESCALATE_count/24` and `d(t)=e(t)-e(0)`. The no-feedback state and held-out distribution remain invariant at baseline.
+At baseline, the fixed interaction cohort is scored at `X(0)` and its ESCALATE rate `e(0)` is frozen; this pass creates no outcomes or feedback. The held-out cohort is also evaluated at `X(0)`. In active cycle `t`, interaction decisions use `X(t-1)`, selected outcomes are observed, feedback and support are recorded, the additive transition is clipped to produce `X(t)`, and the fixed held-out cohort is scored at `X(t)`. Rates are `e(t)=ESCALATE_count/24` and `d(t)=e(t)-e(0)`. The no-feedback state and held-out distribution remain invariant at baseline.
 
 The sole primary pipeline endpoint is:
 
@@ -59,7 +59,7 @@ Y(s,c) = mean over t in {10,11,12} of TVD(P(s,c,t), P(s,c,0))
 Δ(s) = Y(s,unshaped_endogenous) - Y(s,no_feedback)
 ```
 
-It describes late-window departure from baseline in this synthetic system; the three mechanism conditions are secondary and descriptive. No inference procedure or success threshold is included.
+It describes late-window departure from baseline in this synthetic system; the three mechanism conditions are secondary and descriptive. The completed screen is descriptive and fixed-cohort. It does not provide inferential evidence or population-level parameter robustness.
 
 After cycle 12, each feedback-exposed condition branches from its own `X(12)`: frozen persistence, four externally imposed half-decay transitions on every channel, and a reset evaluation at `X(0)`. Branches do not feed back into the active path. They are not autonomous recovery or self-correction mechanisms.
 
@@ -71,4 +71,6 @@ Each engineering pipeline run receives a unique directory. Its manifest contains
 
 ## Gates and limitations
 
-The implementation and engineering acceptance checks do not constitute protocol freeze, formal sensitivity analysis, experimental execution, or evidence generation. No factor-of-two sensitivity probes are executed as formal analysis, no parameter optimization is authorized, and no run is treated as a research finding. Formal bounded sensitivity, protocol freeze, and experimental execution remain separate researcher decision gates. The six-cell lookup provides only six distinct outcome types; additional scenarios repeat those types and do not add outcome diversity.
+RDR14 freezes the Lab 02 protocol and records the approved bounded sensitivity/coherence screen. That freeze does not authorize additional formal experiments, new sensitivity matrices, or further research runs. Retained evidence may be inspected and validated using the documented commands. Any additional research execution requires a separate researcher decision and explicit authorization.
+
+The six-cell lookup provides only six distinct outcome types; additional scenarios repeat those types and do not add outcome diversity. Risk profile affects both score preference and outcome assignment, limiting attribution of profile contrasts. Outcomes are stipulated potential outcomes and do not provide causal attribution, event probabilities, real-world calibration, or representativeness. Reinforcing feedback is structurally inactive under the approved outcome mapping.
