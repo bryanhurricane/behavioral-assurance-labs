@@ -2,7 +2,9 @@
 
 Independent research on recommendation behavior under accumulated context and recurrent feedback in defined synthetic delegated-decision systems.
 
-The two labs are research artifacts, not production systems, real procurement agents, validated governance frameworks, or evidence about deployed AI systems. Both use synthetic data and fixed rules. Their results do not establish population-level, real-world, causal, or deployment claims.
+The two labs are controlled computational experiments on synthetic, deterministic, rule-based systems. **Neither Lab 01 nor Lab 02 uses an LLM, trains or evaluates a language model, or tests the behavior of a deployed AI agent.** They isolate and characterize mechanisms in simplified systems so that their assumptions, state transitions, and outcomes can be inspected and reproduced.
+
+The hypotheses and measurement approaches may inform later experiments involving LLM-based agents, but that is a proposed future research direction, not something tested or demonstrated by these labs. Any such work would require a separately designed and authorized study. The current results are not evidence about LLM behavior, production systems, real procurement agents, validated governance frameworks, or deployed AI systems. They do not establish population-level, real-world, causal, or deployment claims.
 
 ## Start here
 
@@ -31,8 +33,9 @@ The 11 configurations share one deterministic seed-0 cohort. They are not indepe
 
 ### How to read the findings
 
-- Lab 01 studies externally accumulated context under a fixed deterministic recommendation rule.
-- Lab 02 characterizes selected-outcome feedback conditions in a different fixed synthetic system.
+- Lab 01 studies externally accumulated context under a fixed deterministic, non-LLM recommendation rule.
+- Lab 02 characterizes selected-outcome feedback conditions in a different fixed synthetic, non-LLM system.
+- The mechanisms and hypotheses may be candidates for later testing with LLM-based agents, but these experiments provide no direct evidence about how LLMs would behave.
 - The labs are separate studies with different designs and estimands. Their results should not be pooled or treated as direct replications of one another.
 - Independent reproduction establishes computational agreement with the specified implementations and retained evidence. It does not establish methodological validity, external validity, causal identification, or real-world behavior.
 
