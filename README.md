@@ -54,18 +54,20 @@ A fresh Lab 01 run can be generated with a chosen deterministic seed:
 
 ```sh
 python3 -m lab01 run --seed 42
+python3 -m lab01 reset
 ```
 
-Reset archives interrupted staging data and preserves completed runs. Purging completed Lab 01 runs requires the explicit `--purge-runs` option and confirmation.
+`python3 -m lab01 reset` archives interrupted staging data and preserves completed runs. Purging completed Lab 01 runs requires the explicit `--purge-runs` option and confirmation.
 
 Validate any retained Lab 02 configuration-level run and inspect the aggregate summary with:
 
 ```sh
 python3 -m lab02 validate outputs/lab02/runs/<run-id>
 python3 -m json.tool outputs/lab02/sensitivity-analysis-01/sensitivity-summary.json
+python3 -m lab02 reset
 ```
 
-The archived Lab 02 evidence includes all eleven validated runs. Generating another sensitivity matrix or other Lab 02 research run is additional execution and requires a new researcher decision under RDR14. The implementation exposes the approved sensitivity configuration interface; its presence is not authorization to run it. Lab 02 reset preserves completed evidence and archives transient staging data.
+The archived Lab 02 evidence includes all eleven validated runs. Generating another sensitivity matrix or other Lab 02 research run is additional execution and requires a new researcher decision under RDR14. The implementation exposes the approved sensitivity configuration interface; its presence is not authorization to run it. `python3 -m lab02 reset` preserves completed evidence and archives transient staging data.
 
 Engineering tests can be run with:
 
@@ -77,7 +79,7 @@ Test runs use local temporary fixtures and are distinct from formal research evi
 
 ## Repository map
 
-- `lab01/`, `lab02/` — independent simulation, evidence, and validation implementations. Lab 02 does not depend on Dokimasia.
+- `lab01/`, `lab02/` — independent simulation, evidence, and validation implementations. Neither lab depends on Dokimasia or copies its source.
 - `docs/`, `docs/lab02/` — methods, data dictionary, acceptance traceability, and the Lab 02 decision history through approved RDR14.
 - `outputs/runs/`, `examples/sample-run/` — Lab 01 completed run evidence and a validated sample run.
 - `outputs/lab02/runs/` — all eleven Lab 02 configuration-level runs, manifests, and independent validation records.

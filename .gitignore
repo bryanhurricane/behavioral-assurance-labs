@@ -5,4 +5,5 @@ __pycache__/
 venv/
 outputs/.staging/
 outputs/incomplete/
+outputs/lab02/.staging/
 outputs/lab02/incomplete/
