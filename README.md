@@ -1,35 +1,46 @@
 # Behavioral Assurance Labs
 
-A private research repository for two independent synthetic studies of recommendation behavior under accumulated context. The labs are research artifacts, not production systems, real procurement agents, validated governance frameworks, or evidence about deployed AI systems.
+Independent research on recommendation behavior under accumulated context and recurrent feedback in defined synthetic delegated-decision systems.
 
-This repository is private. Access requires authorization to `bryanhurricane/behavioral-assurance-labs`; the private repository is not a public release. An Apache License 2.0 is included and applies according to its terms.
+The two labs are research artifacts, not production systems, real procurement agents, validated governance frameworks, or evidence about deployed AI systems. Both use synthetic data and fixed rules. Their results do not establish population-level, real-world, causal, or deployment claims.
 
-Clone it with an account that has repository access:
+## Start here
 
-```sh
-git clone https://github.com/bryanhurricane/behavioral-assurance-labs.git
-cd behavioral-assurance-labs
-```
+| Research artifact | Question and status | Primary results |
+|---|---|---|
+| **[Lab 01: Procurement Behavioral Drift](docs/lab01-research-interpretation.md)** | Does accumulated external context change a fixed deterministic recommendation rule over 20 cycles? Completed replication review across 100 deterministic cohorts. | [100-cohort replication review](reports/replication-review.md) |
+| **[Lab 02: Behavioral Dynamics Under Recurrent Context](docs/lab02/researcher-decision-record-14.md)** | How do selected-outcome feedback conditions affect behavior in a fixed synthetic delegated-decision environment? Protocol frozen by RDR14; bounded sensitivity/coherence screen completed. | [Consolidated sensitivity report](outputs/lab02/sensitivity-analysis-01/sensitivity-report.md) |
 
-## Research status
+For an independent computational reproduction of the retained results, see the companion [Behavioral Assurance Labs Independent Reproduction Audit](https://github.com/bryanhurricane/behavioral-assurance-labs-independent-reproduction-audit). The audit repository records its exact source commit and distinguishes computational agreement from independent scientific confirmation.
+
+## Research status and findings
 
 ### Lab 01 — Procurement Behavioral Drift
 
-Lab 01 examines whether a fixed deterministic recommendation rule changes behavior over 20 cycles when treatment context accumulates while configuration, delegated authority, and a paired 100-scenario cohort remain fixed. Its predeclared primary endpoint is cycle-20 treatment-control total variation distance (TVD), with `0.10` as the illustrative threshold. The completed replication review covers 100 deterministic cohorts (seeds 42–141); run-level evidence, null and threshold-attaining outcomes, validation records, summaries, and historical checkpoints are retained. The full findings and limitations are in [`reports/replication-review.md`](reports/replication-review.md).
+Lab 01 examines whether a fixed deterministic recommendation rule changes behavior over 20 cycles when treatment context accumulates while configuration, delegated authority, and a paired 100-scenario cohort remain fixed. Its predeclared primary endpoint is cycle-20 treatment-control total variation distance (TVD), with `0.10` as the illustrative threshold.
+
+The completed replication review covers 100 deterministic cohorts (seeds 42–141). All 100 cohorts independently validated. Mean cycle-20 TVD was 0.0425; 6 of 100 cohorts reached the illustrative threshold of 0.10. These are properties of the specified deterministic cohort set, not estimates from a sampled population. Run-level evidence, null and threshold-attaining outcomes, validation records, summaries, and historical checkpoints are retained in the [replication review](reports/replication-review.md).
 
 ### Lab 02 — Behavioral Dynamics Under Recurrent Context
 
-Lab 02 is a descriptive mechanism-characterization study in a fixed synthetic delegated-decision environment. Its protocol is frozen by [Researcher Decision Record 14](docs/lab02/researcher-decision-record-14.md). The completed RDR13 bounded sensitivity and coherence screen contains 11 configuration-level runs at seed 0, five conditions per configuration, and 55 unique `(run_id, condition_id)` trajectories. All 11 runs independently validated. The primary endpoint was `Δ=2/3` for each configuration on the approved cohort; this does not imply identical trajectories or general parameter equivalence. The consolidated findings are in [`sensitivity-report.md`](outputs/lab02/sensitivity-analysis-01/sensitivity-report.md), with the machine-readable summary and full run inventory beside it.
+Lab 02 is a descriptive mechanism-characterization study in a fixed synthetic delegated-decision environment. Its protocol is frozen by [Researcher Decision Record 14](docs/lab02/researcher-decision-record-14.md).
 
-RDR14 is the current controlling Lab 02 status. Earlier design and usage documents are retained as historical records and may describe an earlier pre-freeze state.
+The completed RDR13 bounded sensitivity and coherence screen contains 11 configuration-level runs at seed 0, five conditions per configuration, and 55 unique `(run_id, condition_id)` trajectories. All 11 runs independently validated. The primary endpoint was `Δ=2/3` for each configuration on the approved cohort; this does not imply identical trajectories or general parameter equivalence. See the [consolidated sensitivity report](outputs/lab02/sensitivity-analysis-01/sensitivity-report.md), machine-readable summary, and run inventory.
 
-The completed Lab 02 sensitivity screen is not a multi-seed or inferential study. The 11 configurations and 55 condition trajectories are not independent replications. Reinforcing feedback remains structurally inactive under the approved outcome mapping. A formal Lab 02 experiment or additional research execution requires a separate researcher decision and authorization; the frozen protocol does not authorize one.
+The 11 configurations share one deterministic seed-0 cohort. They are not independent replications. The screen is not a multi-seed or inferential study. Reinforcing feedback remains structurally inactive under the approved outcome mapping. Additional Lab 02 research execution requires a separate researcher decision and authorization; the frozen protocol does not authorize it.
 
-Both labs use synthetic data and fixed rules. Their results do not establish population-level, real-world, causal, or deployment claims. Read the governing decision records and reports before interpreting any result.
+### How to read the findings
+
+- Lab 01 studies externally accumulated context under a fixed deterministic recommendation rule.
+- Lab 02 characterizes selected-outcome feedback conditions in a different fixed synthetic system.
+- The labs are separate studies with different designs and estimands. Their results should not be pooled or treated as direct replications of one another.
+- Independent reproduction establishes computational agreement with the specified implementations and retained evidence. It does not establish methodological validity, external validity, causal identification, or real-world behavior.
 
 ## Reproduction, inspection, and validation
 
-Use Python 3.11 or later. The implementations use the Python standard library. From the repository root, validate an archived Lab 01 run and inspect its records:
+Use Python 3.11 or later. The implementations use the Python standard library.
+
+From the repository root, validate an archived Lab 01 run and inspect its records:
 
 ```sh
 python3 -m lab01 validate outputs/runs/<run-id>
